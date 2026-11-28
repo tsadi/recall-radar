@@ -1,41 +1,5 @@
 [
  {
-  "source": "NHTSA",
-  "id": "26E087000",
-  "date": "2026-11-20",
-  "title": "Waymo LLC: Vehicle May Fail to Remain Stopped for Traffic Control Hand Gestures",
-  "hazard": "Proceeding into an intersection under manual traffic control without permission increases the risk of a crash.",
-  "description": "ELECTRICAL SYSTEM Waymo LLC (Waymo) is recalling certain 5th Generation and 6th Generation Automated Driving Systems (ADS) operating a software version prior to the September 17, 2026 release. The vehicle may fail to remain stopped after initially stopping for traffic control hand gestures from law enforcement.",
-  "remedy": "Waymo has updated the ADS software, free of charge. All affected vehicles were repaired by November 6, 2026.",
-  "manufacturer": "Waymo LLC",
-  "country": "",
-  "units": 4488,
-  "url": "https://www.nhtsa.gov/recalls?nhtsaId=26E087000",
-  "flags": [],
-  "topics": [
-   "robotics"
-  ],
-  "score": 2
- },
- {
-  "source": "NHTSA",
-  "id": "26E086000",
-  "date": "2026-11-20",
-  "title": "Waymo LLC: Software May Allow Vehicle to Drive in Closed Lane on Freeway",
-  "hazard": "Driving in a closed lane on a freeway increases the risk of a crash.",
-  "description": "ELECTRICAL SYSTEM Waymo LLC (Waymo) is recalling certain 5th Generation and 6th Generation Automated Driving Systems (ADS). The software may allow the vehicle to enter a closed freeway lane and continue driving at speed.",
-  "remedy": "Beginning November 11, 2026, Waymo modified the scope of operations to avoid conditions that presented an increased likelihood of encountering closed freeway lanes. The final remedy is currently under development.",
-  "manufacturer": "Waymo LLC",
-  "country": "",
-  "units": 4488,
-  "url": "https://www.nhtsa.gov/recalls?nhtsaId=26E086000",
-  "flags": [],
-  "topics": [
-   "robotics"
-  ],
-  "score": 2
- },
- {
   "source": "SafetyGate",
   "id": "SR/03501/26",
   "date": "2026-11-27",
@@ -68,42 +32,6 @@
   "flags": [],
   "topics": [
    "charging"
-  ],
-  "score": 1
- },
- {
-  "source": "SafetyGate",
-  "id": "SR/03395/26",
-  "date": "2026-11-20",
-  "title": "Toys: Kids music turtle crab toy",
-  "hazard": "Choking. The toy has small parts (label) that can easily detach. A small child could put them in the mouth and choke.",
-  "description": "Musical toy in the shape of a turtle made of hard plastic, featuring buttons and light and sound effects. The toy is battery-operated. The product does not comply with the requirements of the Toy Safety Directive nor with the European standard EN 71-1.",
-  "remedy": "Product Recall From Consumers",
-  "manufacturer": "",
-  "country": "Belgium",
-  "units": null,
-  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119794",
-  "flags": [],
-  "topics": [
-   "battery"
-  ],
-  "score": 1
- },
- {
-  "source": "SafetyGate",
-  "id": "SR/03394/26",
-  "date": "2026-11-20",
-  "title": "Toys: Ride-on toy car",
-  "hazard": "Choking. The toy has small parts (plastic components, stickers and part of a connector) that can easily detach and break. A small child could put them in the mouth and choke.\nIn addition, when opening the battery compartment the screw comes completely loose, posing an additional risk of choking.",
-  "description": "Ride-on toy car with a unicorn made of hard plastic with pink, brown and light blue colours. The toy is battery-operated and features light and sound effects. The product does not comply with the Toy Safety Directive nor with the European standard EN 71-1 and the European standard EN 62115.",
-  "remedy": "Product Recall From Consumers",
-  "manufacturer": "",
-  "country": "Belgium",
-  "units": null,
-  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119797",
-  "flags": [],
-  "topics": [
-   "battery"
   ],
   "score": 1
  }
