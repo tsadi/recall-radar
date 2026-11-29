@@ -1,4 +1,4 @@
-# Recall radar: 2026-11-21 to 2026-11-28
+# Recall radar: 2026-11-22 to 2026-11-29
 
 2 relevant recalls · SafetyGate 2
 
