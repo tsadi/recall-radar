@@ -1,5 +1,23 @@
 [
  {
+  "source": "CPSC",
+  "id": "27107",
+  "date": "2026-11-25",
+  "title": "Zero Motorcycles Recalls Zero Off-Road Motorcycles Due to Risk of Serious Injury or Death from Crash Hazard",
+  "hazard": "The recalled motorcycles\u2019 cruise control can malfunction and cause power to increase, posing a risk of serious injury or death from a crash hazard.",
+  "description": "This recall involves all 2026 Zero XB and XE electric off-road motorcycles. The compact dirt bikes were sold in white and black and have a rechargeable lithium-ion battery. \u201cZero\u201d and the model are printed on the motorcycles\u2019 frame.",
+  "remedy": "Consumers should stop using the motorcycles, also known as dirt bikes, immediately and contact an authorized Zero Motorcycles dealer to schedule a free repair. A qualified technician will install updated cruise control operating firmware.",
+  "manufacturer": "",
+  "country": "China",
+  "units": 2371,
+  "url": "https://cpsc.gov/Recalls/2027/Zero-Motorcycles-Recalls-Zero-Off-Road-Motorcycles-Due-to-Risk-of-Serious-Injury-or-Death-from-Crash-Hazard",
+  "flags": [],
+  "topics": [
+   "battery"
+  ],
+  "score": 6
+ },
+ {
   "source": "SafetyGate",
   "id": "SR/03501/26",
   "date": "2026-11-27",
