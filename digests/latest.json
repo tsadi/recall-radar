@@ -1,23 +1,5 @@
 [
  {
-  "source": "CPSC",
-  "id": "27107",
-  "date": "2026-11-25",
-  "title": "Zero Motorcycles Recalls Zero Off-Road Motorcycles Due to Risk of Serious Injury or Death from Crash Hazard",
-  "hazard": "The recalled motorcycles\u2019 cruise control can malfunction and cause power to increase, posing a risk of serious injury or death from a crash hazard.",
-  "description": "This recall involves all 2026 Zero XB and XE electric off-road motorcycles. The compact dirt bikes were sold in white and black and have a rechargeable lithium-ion battery. \u201cZero\u201d and the model are printed on the motorcycles\u2019 frame.",
-  "remedy": "Consumers should stop using the motorcycles, also known as dirt bikes, immediately and contact an authorized Zero Motorcycles dealer to schedule a free repair. A qualified technician will install updated cruise control operating firmware.",
-  "manufacturer": "",
-  "country": "China",
-  "units": 2371,
-  "url": "https://cpsc.gov/Recalls/2027/Zero-Motorcycles-Recalls-Zero-Off-Road-Motorcycles-Due-to-Risk-of-Serious-Injury-or-Death-from-Crash-Hazard",
-  "flags": [],
-  "topics": [
-   "battery"
-  ],
-  "score": 6
- },
- {
   "source": "SafetyGate",
   "id": "SR/03501/26",
   "date": "2026-11-27",
@@ -29,24 +11,6 @@
   "country": "France",
   "units": null,
   "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119858",
-  "flags": [],
-  "topics": [
-   "charging"
-  ],
-  "score": 1
- },
- {
-  "source": "SafetyGate",
-  "id": "SR/02924/26",
-  "date": "2026-11-25",
-  "title": "Electrical Appliances: Girlanda",
-  "hazard": "Electric_Shock. The live parts of the lamp cap are accessible when the lamp is partially screwed into the lampholder of the luminaire, leading to electric shock. Consequently, the user could touch accessible live parts and receive an electric shock.\n\n\n",
-  "description": "LED-lighting chain. AC Mains pluggable with non-detachable power supply cord, class II, 16 A round plug. E27 lamp holders. The product does not comply with the requirements of the Low Voltage Directive and the relevant European standard EN IEC 60598.",
-  "remedy": "Product Recall From Consumers",
-  "manufacturer": "",
-  "country": "Finland",
-  "units": null,
-  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119318",
   "flags": [],
   "topics": [
    "charging"
