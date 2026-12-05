@@ -36,23 +36,5 @@
    "battery"
   ],
   "score": 1
- },
- {
-  "source": "SafetyGate",
-  "id": "SR/03501/26",
-  "date": "2026-11-27",
-  "title": "Electrical Appliances: Chargeur universel pour tondeuses",
-  "hazard": "Electric_Shock. The internal wires of the product connected to the mains are not fixed correctly. In addition, the insulation distance between the live parts connected to the mains and the accessible parts is insufficient. Consequently, the user may receive an electric shock.",
-  "description": "Electric charger with input voltage: 100-240\u00a0V\u00a0AC, output: 3.6\u00a0V\u00a0DC, input current: 0.3\u00a0A and output: 1.5\u00a0A. The product does not comply with the requirements of the Low Voltage Directive.",
-  "remedy": "Removal From Online Marketplace",
-  "manufacturer": "",
-  "country": "France",
-  "units": null,
-  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119858",
-  "flags": [],
-  "topics": [
-   "charging"
-  ],
-  "score": 1
  }
 ]

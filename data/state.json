@@ -6870,5 +6870,21 @@
   "flags": [],
   "topics": [],
   "score": 0
+ },
+ {
+  "source": "NHTSA",
+  "id": "26V794000",
+  "date": "2026-12-02",
+  "title": "Kovatch Mobile Equipment Corp.: Rear Sliding Hosebed Cover May Detach",
+  "hazard": "A detached cover may fall and hit people near the vehicle, increasing the risk of injury.",
+  "description": "EQUIPMENT Kovatch Mobile Equipment Corp. (KME) is recalling certain 2025 Spartan Fire FC-94, KME Predator, 2024-2025 Panther, and 2024-2026 Severe Service emergency vehicles. The rear cover may bypass the track latch and physical stop and detach if the sliding hosebed covers are not fully seated.",
+  "remedy": "Dealers will inspect the vehicle and install a secondary mechanical stop as necessary, free of charge. Owner notification letters are expected to be mailed January 11, 2027. Owners may contact KME customer service at 1-800-235-3928.",
+  "manufacturer": "Kovatch Mobile Equipment Corp.",
+  "country": "",
+  "units": 16,
+  "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V794000",
+  "flags": [],
+  "topics": [],
+  "score": 0
  }
 ]
