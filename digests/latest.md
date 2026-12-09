@@ -1,6 +1,6 @@
-# Recall radar: 2026-12-01 to 2026-12-08
+# Recall radar: 2026-12-02 to 2026-12-09
 
-2 relevant recalls · CPSC 1 · SafetyGate 1
+3 relevant recalls · CPSC 1 · SafetyGate 2
 
 ## Worth a post
 
@@ -14,4 +14,5 @@ https://cpsc.gov/Recalls/2027/Fantasia-Trading-Recalls-AnkerWork-Speakers-Due-to
 | Score | Date | Source | Topics | Recall | Units |
 |---|---|---|---|---|---|
 | 10 | 2026-12-03 | CPSC | battery | [Fantasia Trading Recalls AnkerWork Speakers Due to Risk of Serious Injury from…](https://cpsc.gov/Recalls/2027/Fantasia-Trading-Recalls-AnkerWork-Speakers-Due-to-Risk-of-Serious-Injury-from-Overheating-and-Fire-Hazards) | 14,000 |
+| 1 | 2026-12-08 | SafetyGate | battery | [Motor Vehicles: C3 Aircross V3, C3 V5](https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119651) |  |
 | 1 | 2026-12-04 | SafetyGate | battery | [Toys: Crawling phone turtle](https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119783) |  |
