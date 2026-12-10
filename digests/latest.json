@@ -21,6 +21,26 @@
  },
  {
   "source": "SafetyGate",
+  "id": "SR/03566/26",
+  "date": "2026-12-09",
+  "title": "Electrical Appliances: Hair clipper charger",
+  "hazard": "Electric_Shock, Fire. The creepage and clearance distances of the electrical circuit of the device and its insulation are inadequate. Live parts may become accessible, and the user could receive an electric shock. Moreover, this may lead to a fire.",
+  "description": "Charger intended to be used with hair trimmers The product does not comply with the requirements of the Low Voltage Directive nor with the European standards EN 61558-1 and EN 61558-2.",
+  "remedy": "Removal From Online Marketplace",
+  "manufacturer": "",
+  "country": "France",
+  "units": null,
+  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119950",
+  "flags": [
+   "fire"
+  ],
+  "topics": [
+   "charging"
+  ],
+  "score": 4
+ },
+ {
+  "source": "SafetyGate",
   "id": "SR/03643/26",
   "date": "2026-12-08",
   "title": "Motor Vehicles: C3 Aircross V3, C3 V5",
