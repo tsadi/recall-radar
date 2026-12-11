@@ -1,25 +1,5 @@
 [
  {
-  "source": "CPSC",
-  "id": "27116",
-  "date": "2026-12-03",
-  "title": "Fantasia Trading Recalls AnkerWork Speakers Due to Risk of Serious Injury from Overheating and Fire Hazards",
-  "hazard": "The recalled speakers\u2019 lithium-ion battery can overheat, posing risk of serious injury or death from fire hazard.",
-  "description": "This recall involves AnkerWork S500 Portable Conference Speakers. The portable conference speakers have a rounded, low-profile design, featuring a black upper surface with a speaker grille, metallic-silver side housing, and four front control buttons. Each unit bears a unique serial number (\"SN\"), and the Model number A3305 printed on the back of the product. Only products with model number A3305 are included in this recall. ",
-  "remedy": "Consumers should stop using the recalled AnkerWork S500 Portable Conference Speakers immediately and contact Fantasia Trading to receive a full cash refund of the original purchase price via PayPal.  Consumers may alternatively receive a gift card in the amount of $249.99, approximately $30 more than the original purchase price, that can be used for the purchase of any Anker, Soundcore or Eufy products. Consumers will need to submit a photo of their recalled speaker showing the model number, serial number and the word \u201cRecalled\u201d written on the speaker in permanent marker.  Consumers will be asked to dispose of the speaker in accordance with applicable laws and regulations before receiving a refund or gift card.   \n \nNote: Do not throw this recalled lithium-ion battery or device in the trash, the general recycling stream (e.g., street-level or curbside recycling bins), or used battery recycling boxes found at various retail and home improvement stores. Recalled lithium-ion batteries must be disposed of differently than other batteries, because they present a greater risk of fire. Your municipal household hazardous waste (HHW) collection center may accept this recalled lithium-ion battery or device for disposal. Before taking your battery or device to a HHW collection center, contact that office ahead of time and ask whether it accepts recalled lithium-ion batteries. If it does not, contact your municipality for further guidance.",
-  "manufacturer": "",
-  "country": "China",
-  "units": 14000,
-  "url": "https://cpsc.gov/Recalls/2027/Fantasia-Trading-Recalls-AnkerWork-Speakers-Due-to-Risk-of-Serious-Injury-from-Overheating-and-Fire-Hazards",
-  "flags": [
-   "fire"
-  ],
-  "topics": [
-   "battery"
-  ],
-  "score": 10
- },
- {
   "source": "SafetyGate",
   "id": "SR/03566/26",
   "date": "2026-12-09",
@@ -38,6 +18,60 @@
    "charging"
   ],
   "score": 4
+ },
+ {
+  "source": "SafetyGate",
+  "id": "SR/03673/26",
+  "date": "2026-12-09",
+  "title": "Toys: Bath Toys Light up",
+  "hazard": "Choking. The toy has small parts (mermaid figure) that can easily detach. A small child could put them in the mouth and choke.",
+  "description": "Set of eight bath toy animals in different colours with non-replaceable batteries. The product does not comply with the requirements of the Toy Safety Directive nor with European standard EN 71-1.",
+  "remedy": "Removal From Online Marketplace",
+  "manufacturer": "",
+  "country": "Austria",
+  "units": null,
+  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119992",
+  "flags": [],
+  "topics": [
+   "battery"
+  ],
+  "score": 1
+ },
+ {
+  "source": "SafetyGate",
+  "id": "SR/03670/26",
+  "date": "2026-12-09",
+  "title": "Motor Vehicles: Grande Panda - BEV",
+  "hazard": "Injuries. A mounting component near the 12 V battery connection assembly may interfere with the assembly in the event of a collision, causing a loss of electrical power. As a result, certain functions, including the opening of the vehicle doors from the outside, may fail. This could hinder the rescue of occupants following an accident, increasing the risk of injury.",
+  "description": "Passenger car. The product does not comply with the Regulation on the approval and market surveillance of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles.",
+  "remedy": "Product Recall From Consumers",
+  "manufacturer": "",
+  "country": "France",
+  "units": null,
+  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119653",
+  "flags": [],
+  "topics": [
+   "battery"
+  ],
+  "score": 1
+ },
+ {
+  "source": "SafetyGate",
+  "id": "SR/03671/26",
+  "date": "2026-12-09",
+  "title": "Motor Vehicles: Frontera",
+  "hazard": "Injuries. A mounting component near the 12 V battery connection assembly may interfere with the assembly in the event of a collision, causing a loss of electrical power. As a result, certain functions, including the opening of the vehicle doors from the outside, may fail. This could hinder the rescue of occupants following an accident, increasing the risk of injury.",
+  "description": "Passenger car. The product does not comply with the Regulation on the approval and market surveillance of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles.",
+  "remedy": "Product Recall From Consumers",
+  "manufacturer": "",
+  "country": "France",
+  "units": null,
+  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119652",
+  "flags": [],
+  "topics": [
+   "battery"
+  ],
+  "score": 1
  },
  {
   "source": "SafetyGate",
