@@ -21,6 +21,24 @@
  },
  {
   "source": "SafetyGate",
+  "id": "SR/03718/26",
+  "date": "2026-12-11",
+  "title": "Lifts: Nonlinear Energy Storage Buffer Nonlinear Energy S",
+  "hazard": "Injuries. The buffers do not prevent a too quick deceleration of the lift, causing injuries to the people inside.",
+  "description": "Nonlinear energy storage lift buffer The product does not comply with the requirements of the Lifts Directive.",
+  "remedy": "Import Rejected At Border; Ban Marketing Of Product",
+  "manufacturer": "",
+  "country": "Malta",
+  "units": null,
+  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120125",
+  "flags": [],
+  "topics": [
+   "energy-storage"
+  ],
+  "score": 1
+ },
+ {
+  "source": "SafetyGate",
   "id": "SR/03673/26",
   "date": "2026-12-09",
   "title": "Toys: Bath Toys Light up",
@@ -85,24 +103,6 @@
   "country": "France",
   "units": null,
   "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119651",
-  "flags": [],
-  "topics": [
-   "battery"
-  ],
-  "score": 1
- },
- {
-  "source": "SafetyGate",
-  "id": "SR/03379/26",
-  "date": "2026-12-04",
-  "title": "Toys: Crawling phone turtle",
-  "hazard": "Choking. The toy contains small parts (decorative elements). Moreover, the product has a protruding part (the detachable phone). Small children may put them in the mouth and choke. ",
-  "description": "Toy in the shape of a crawling toy turtle made of hard, colourful plastic, with various interactive functions, including piano keys and a detachable toy telephone. The toy is battery-operated. The product does not comply with the requirements of the Toy Safety Directive nor with the European standard EN 71-1",
-  "remedy": "Product Recall From Consumers",
-  "manufacturer": "",
-  "country": "Belgium",
-  "units": null,
-  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119783",
   "flags": [],
   "topics": [
    "battery"

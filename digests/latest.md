@@ -1,4 +1,4 @@
-# Recall radar: 2026-12-04 to 2026-12-11
+# Recall radar: 2026-12-05 to 2026-12-12
 
 6 relevant recalls · SafetyGate 6
 
@@ -14,8 +14,8 @@ https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119950
 | Score | Date | Source | Topics | Recall | Units |
 |---|---|---|---|---|---|
 | 4 | 2026-12-09 | SafetyGate | charging | [Electrical Appliances: Hair clipper charger](https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119950) |  |
+| 1 | 2026-12-11 | SafetyGate | energy-storage | [Lifts: Nonlinear Energy Storage Buffer Nonlinear Energy S](https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120125) |  |
 | 1 | 2026-12-09 | SafetyGate | battery | [Toys: Bath Toys Light up](https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119992) |  |
 | 1 | 2026-12-09 | SafetyGate | battery | [Motor Vehicles: Grande Panda - BEV](https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119653) |  |
 | 1 | 2026-12-09 | SafetyGate | battery | [Motor Vehicles: Frontera](https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119652) |  |
 | 1 | 2026-12-08 | SafetyGate | battery | [Motor Vehicles: C3 Aircross V3, C3 V5](https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119651) |  |
-| 1 | 2026-12-04 | SafetyGate | battery | [Toys: Crawling phone turtle](https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119783) |  |
