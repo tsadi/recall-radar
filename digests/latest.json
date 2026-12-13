@@ -1,5 +1,105 @@
 [
  {
+  "source": "CPSC",
+  "id": "27131",
+  "date": "2026-12-10",
+  "title": "Alliance Sports Group Recalls HALO Power Banks Due to Risk of Serious Injury or Death from Fire or Burn Hazards",
+  "hazard": "The power banks\u2019 lithium-ion battery can overheat and ignite, posing a risk of serious injury or death from fire or burn hazards.",
+  "description": "This recall involves the HALO Lipstick Power Banks. The portable power banks have a foldable plug and two charging ports and came with a USB cable and a lanyard. They were sold in the following colors or patterns as described on the product packaging: black (Midnight, model HAL-PBK-0060); dark blue (Royal Blue, model HAL-PBK-0061); white and silver (Snow, model HAL-PBK-0062); beige with a colored stamp motif (Vintage Stamp, model HAL-PBK-0063); red and green with cardinal print (Cardinal Red, model HAL-PBK-0064); black and white with stylized paw print (Pawprint, model HAL-PBK-0085); teal and blue (Aqua, model HAL-PBK-0086); and pink and green with retro telephone motif (Call Me, model HAL-PBK-0087). The Halo logo is printed on the front of the power banks and the model on an attached label.",
+  "remedy": "Consumers should stop using the power banks immediately and contact Alliance Sports Group for a free replacement power bank, including shipping. Consumers will be asked to write, in permanent marker, \u201cRecalled\u201d on the power bank and go to Halo.acgbrands.com/en_US/contact.html#recall to submit a photo of the marked power bank. Consumers should then dispose of the recalled product in accordance with applicable laws and regulations.  \n \nNote: Do not throw this recalled lithium-ion battery or device in the trash, the general recycling stream (e.g., street-level or curbside recycling bins), or used battery recycling boxes found at various retail and home improvement stores. Recalled lithium-ion batteries must be disposed of differently than other batteries, because they present a greater risk of fire. Your municipal household hazardous waste (HHW) collection center may accept this recalled lithium-ion battery or device for disposal. Before taking your battery or device to a HHW collection center, contact that office ahead of time and ask whether it accepts recalled lithium-ion batteries. If it does not, contact your municipality for further guidance.",
+  "manufacturer": "",
+  "country": "China",
+  "units": 101270,
+  "url": "https://cpsc.gov/Recalls/2027/Alliance-Sports-Group-Recalls-HALO-Power-Banks-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-or-Burn-Hazards",
+  "flags": [
+   "fire"
+  ],
+  "topics": [
+   "battery"
+  ],
+  "score": 11
+ },
+ {
+  "source": "CPSC",
+  "id": "27135",
+  "date": "2026-12-10",
+  "title": "BRIGHTZ Recalls StreamerBrightz Lighted Tassels Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Mandatory Standard for Consumer Products with Coin Batteries",
+  "hazard": "The lighted tassels violate the mandatory safety standard for consumer products with button cell and coin batteries because the coin batteries can be accessed easily by children, posing an ingestion hazard. Additionally, the packaging and product do not have the warnings required under Reese\u2019s Law. When button cell or coin batteries are swallowed, the ingested batteries can cause serious injuries, internal chemical burns, and death.",
+  "description": "This recall involves StreamerBrightz lighted tassels, models I2731 and I2731-AM. The lighted tassels come in pastel iridescent colors and have a white plastic end that attaches to a bicycle. They are packaged with a paper label that has a rainbow and stars on a purple background with the words \u201cTRY ME\u201d \u201cWeather Resistant\u201d and \u201cBatteries Included\u201d printed on the front and the model numbers on the back.",
+  "remedy": "Consumers should stop using the recalled lighted tassels immediately and contact BRIGHTZ for a full refund. BRIGHTZ will provide a prepaid shipping label for returning the recalled product.   \n\nNote: Button cell batteries are hazardous. Batteries should be disposed of or recycled by following local hazardous waste procedures.",
+  "manufacturer": "",
+  "country": "China; Vietnam",
+  "units": 83615,
+  "url": "https://cpsc.gov/Recalls/2027/BRIGHTZ-Recalls-StreamerBrightz-Lighted-Tassels-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Consumer-Products-with-Coin-Batteries",
+  "flags": [
+   "fire"
+  ],
+  "topics": [
+   "battery"
+  ],
+  "score": 10
+ },
+ {
+  "source": "CPSC",
+  "id": "27121",
+  "date": "2026-12-10",
+  "title": "Quince Recalls Electric Stainless-Steel Salt and Pepper Mills Due to Risk of Serious Injury from Burn and Fire Hazards",
+  "hazard": "The recalled electric salt and pepper mills can overheat while in use, posing risk of serious injury from burn and fire hazards.",
+  "description": "This recall involves Quince electric, stainless steel salt and pepper mills. The mills were sold individually and in sets of two, measure about 8.42 inches high and about 2.16 inches in diameter and are powered by AAA batteries. The mills have a clear oval-shaped window on the front and a copper-colored grind-adjusting button on the top. \u201cS\u201d or \u201cP\u201d is printed on the top of the mills and \u201cQuince\u201d is printed on the box packaging.",
+  "remedy": "Consumers should stop using the mills immediately and contact Quince for a full refund to the original form of payment. Consumers will be asked to write \u201cRECALL\u201d in permanent marker on the front of the mills, to disassemble them and upload a photo of the marked mills in the trash to http://www.Quince.com/recalls.",
+  "manufacturer": "",
+  "country": "China",
+  "units": 9235,
+  "url": "https://cpsc.gov/Recalls/2027/Quince-Recalls-Electric-Stainless-Steel-Salt-and-Pepper-Mills-Due-to-Risk-of-Serious-Injury-from-Burn-and-Fire-Hazards",
+  "flags": [
+   "fire"
+  ],
+  "topics": [
+   "battery"
+  ],
+  "score": 9
+ },
+ {
+  "source": "CPSC",
+  "id": "27130",
+  "date": "2026-12-10",
+  "title": "Oitnlaughter Recalls Video Game LED Finger Lights Toys Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Mandatory Standard for Toys",
+  "hazard": "The recalled finger light toys violate the mandatory safety standard for children\u2019s toys because the toys contain button cell batteries that can be easily accessed by children. If button cell or coin batteries are swallowed, the ingested batteries can cause serious injuries, including internal chemical burns, and death.",
+  "description": "This recall involves Oitnlaughter Video Game Finger Lights. The finger lights come in a 36-piece-set including the colors red, blue, purple, green, orange and pink. When activated, the finger lights project six game designs (arcade joystick, game controller, handheld game console, classic gamepad, retro game controller and arcade cabinet). Each finger light measures approximately 5.4 cm (2.1 inches) tall and 1.9 cm (0.7 inches) wide. The finger lights have \u201cOitnlaughter\u201d and \u201cDM0004\u201d printed on labels located on the outer packaging.",
+  "remedy": "Consumers should stop using the recalled toys immediately, take them away from children and contact Oitnlaughter for a full refund. Consumers will be asked to send a photo of the finger lights in the trash to delightmi@outlook.com. Consumers should then dispose of the product.  \n\nNote: Button cell batteries can be hazardous. Batteries should be disposed of or recycled by following local hazardous waste procedures.",
+  "manufacturer": "",
+  "country": "China",
+  "units": 947,
+  "url": "https://cpsc.gov/Recalls/2027/Oitnlaughter-Recalls-Video-Game-LED-Finger-Lights-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Toys",
+  "flags": [
+   "fire"
+  ],
+  "topics": [
+   "battery"
+  ],
+  "score": 8
+ },
+ {
+  "source": "CPSC",
+  "id": "27129",
+  "date": "2026-12-10",
+  "title": "OLLIEGE Recalls Halloween LED Finger Lights Toys Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Mandatory Standard for Toys",
+  "hazard": "The recalled finger light toys violate the mandatory safety standard for children\u2019s toys because the toys contain button cell batteries that can be easily accessed by children. If button cell or coin batteries are swallowed, the ingested batteries can cause serious injuries, including internal chemical burns, and death.",
+  "description": "This recall involves Olliege Halloween LED Finger Lights. The finger lights come in a 12-piece-set including six different colors: green, white, orange, blue, red and purple (two of each color). When activated, the finger lights project Halloween themed patterns.",
+  "remedy": "Consumers should stop using the recalled toys immediately, take them away from children and contact Olliege for a full refund. Consumers will be asked to send a photo of the finger lights in the trash to lnbeywrecall@outlook.com. Consumers should then dispose of the product.   \n\nNote: Button cell batteries can be hazardous. Batteries should be disposed of or recycled by following local hazardous waste procedures.",
+  "manufacturer": "",
+  "country": "China",
+  "units": 170,
+  "url": "https://cpsc.gov/Recalls/2027/OLLIEGE-Recalls-Halloween-LED-Finger-Lights-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Toys",
+  "flags": [
+   "fire"
+  ],
+  "topics": [
+   "battery"
+  ],
+  "score": 8
+ },
+ {
   "source": "SafetyGate",
   "id": "SR/03566/26",
   "date": "2026-12-09",

@@ -1,18 +1,33 @@
-# Recall radar: 2026-12-05 to 2026-12-12
+# Recall radar: 2026-12-06 to 2026-12-13
 
-6 relevant recalls · SafetyGate 6
+11 relevant recalls · CPSC 5 · SafetyGate 6
 
 ## Worth a post
 
-**Electrical Appliances: Hair clipper charger** (SafetyGate SR/03566/26, 2026-12-09)
-Electric_Shock, Fire. The creepage and clearance distances of the electrical circuit of the device and its insulation are inadequate. Live parts may become accessible, and the user could receive an electric shock.…
-Standards to look at: UL 1310 / IEC 62368-1 (chargers and power supplies)
-https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119950
+**Alliance Sports Group Recalls HALO Power Banks Due to Risk of Serious Injury or Death from Fire or Burn Hazards** (CPSC 27131, 2026-12-10)
+101,270 units · The power banks’ lithium-ion battery can overheat and ignite, posing a risk of serious injury or death from fire or burn hazards.
+Standards to look at: UL 2054 / IEC 62133-2 (portable packs), UL 2056 (power banks), UN 38.3
+https://cpsc.gov/Recalls/2027/Alliance-Sports-Group-Recalls-HALO-Power-Banks-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-or-Burn-Hazards
+
+**BRIGHTZ Recalls StreamerBrightz Lighted Tassels Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Mandatory Standard for Consumer Products with Coin Batteries** (CPSC 27135, 2026-12-10)
+83,615 units · The lighted tassels violate the mandatory safety standard for consumer products with button cell and coin batteries because the coin batteries can be accessed easily by children, posing an ingestion hazard.…
+Standards to look at: UL 2054 / IEC 62133-2 (portable packs), UL 2056 (power banks), UN 38.3
+https://cpsc.gov/Recalls/2027/BRIGHTZ-Recalls-StreamerBrightz-Lighted-Tassels-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Consumer-Products-with-Coin-Batteries
+
+**Quince Recalls Electric Stainless-Steel Salt and Pepper Mills Due to Risk of Serious Injury from Burn and Fire Hazards** (CPSC 27121, 2026-12-10)
+9,235 units · The recalled electric salt and pepper mills can overheat while in use, posing risk of serious injury from burn and fire hazards.
+Standards to look at: UL 2054 / IEC 62133-2 (portable packs), UL 2056 (power banks), UN 38.3
+https://cpsc.gov/Recalls/2027/Quince-Recalls-Electric-Stainless-Steel-Salt-and-Pepper-Mills-Due-to-Risk-of-Serious-Injury-from-Burn-and-Fire-Hazards
 
 ## All relevant recalls
 
 | Score | Date | Source | Topics | Recall | Units |
 |---|---|---|---|---|---|
+| 11 | 2026-12-10 | CPSC | battery | [Alliance Sports Group Recalls HALO Power Banks Due to Risk of Serious Injury…](https://cpsc.gov/Recalls/2027/Alliance-Sports-Group-Recalls-HALO-Power-Banks-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-or-Burn-Hazards) | 101,270 |
+| 10 | 2026-12-10 | CPSC | battery | [BRIGHTZ Recalls StreamerBrightz Lighted Tassels Due to Risk of Serious Injury…](https://cpsc.gov/Recalls/2027/BRIGHTZ-Recalls-StreamerBrightz-Lighted-Tassels-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Consumer-Products-with-Coin-Batteries) | 83,615 |
+| 9 | 2026-12-10 | CPSC | battery | [Quince Recalls Electric Stainless-Steel Salt and Pepper Mills Due to Risk of…](https://cpsc.gov/Recalls/2027/Quince-Recalls-Electric-Stainless-Steel-Salt-and-Pepper-Mills-Due-to-Risk-of-Serious-Injury-from-Burn-and-Fire-Hazards) | 9,235 |
+| 8 | 2026-12-10 | CPSC | battery | [Oitnlaughter Recalls Video Game LED Finger Lights Toys Due to Risk of Serious…](https://cpsc.gov/Recalls/2027/Oitnlaughter-Recalls-Video-Game-LED-Finger-Lights-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Toys) | 947 |
+| 8 | 2026-12-10 | CPSC | battery | [OLLIEGE Recalls Halloween LED Finger Lights Toys Due to Risk of Serious Injury…](https://cpsc.gov/Recalls/2027/OLLIEGE-Recalls-Halloween-LED-Finger-Lights-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Toys) | 170 |
 | 4 | 2026-12-09 | SafetyGate | charging | [Electrical Appliances: Hair clipper charger](https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119950) |  |
 | 1 | 2026-12-11 | SafetyGate | energy-storage | [Lifts: Nonlinear Energy Storage Buffer Nonlinear Energy S](https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120125) |  |
 | 1 | 2026-12-09 | SafetyGate | battery | [Toys: Bath Toys Light up](https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119992) |  |
