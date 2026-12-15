@@ -1,6 +1,6 @@
-# Recall radar: 2026-12-07 to 2026-12-14
+# Recall radar: 2026-12-08 to 2026-12-15
 
-11 relevant recalls · CPSC 5 · SafetyGate 6
+14 relevant recalls · CPSC 5 · NHTSA 1 · SafetyGate 8
 
 ## Worth a post
 
@@ -28,8 +28,11 @@ https://cpsc.gov/Recalls/2027/Quince-Recalls-Electric-Stainless-Steel-Salt-and-P
 | 9 | 2026-12-10 | CPSC | battery | [Quince Recalls Electric Stainless-Steel Salt and Pepper Mills Due to Risk of…](https://cpsc.gov/Recalls/2027/Quince-Recalls-Electric-Stainless-Steel-Salt-and-Pepper-Mills-Due-to-Risk-of-Serious-Injury-from-Burn-and-Fire-Hazards) | 9,235 |
 | 8 | 2026-12-10 | CPSC | battery | [Oitnlaughter Recalls Video Game LED Finger Lights Toys Due to Risk of Serious…](https://cpsc.gov/Recalls/2027/Oitnlaughter-Recalls-Video-Game-LED-Finger-Lights-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Toys) | 947 |
 | 8 | 2026-12-10 | CPSC | battery | [OLLIEGE Recalls Halloween LED Finger Lights Toys Due to Risk of Serious Injury…](https://cpsc.gov/Recalls/2027/OLLIEGE-Recalls-Halloween-LED-Finger-Lights-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Toys) | 170 |
+| 5 | 2026-12-14 | SafetyGate | battery, charging | [Lighting Equipment: Rose Diamond Table Lamp USB Charging Touch Lamp](https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120018) |  |
+| 5 | 2026-12-14 | SafetyGate | battery, charging | [Lighting Equipment: TELESCOPIC ZOOM FLASHLIGHT](https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120007) |  |
 | 4 | 2026-12-09 | SafetyGate | charging | [Electrical Appliances: Hair clipper charger](https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119950) |  |
 | 1 | 2026-12-11 | SafetyGate | energy-storage | [Lifts: Nonlinear Energy Storage Buffer Nonlinear Energy S](https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120125) |  |
+| 1 | 2026-12-10 | NHTSA | ev-traction | [BMW of North America, LLC: Integrated Brake System's Electronic Control Unit…](https://www.nhtsa.gov/recalls?nhtsaId=26V808000) | 4 |
 | 1 | 2026-12-09 | SafetyGate | battery | [Toys: Bath Toys Light up](https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119992) |  |
 | 1 | 2026-12-09 | SafetyGate | battery | [Motor Vehicles: Grande Panda - BEV](https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119653) |  |
 | 1 | 2026-12-09 | SafetyGate | battery | [Motor Vehicles: Frontera](https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119652) |  |

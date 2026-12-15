@@ -101,6 +101,48 @@
  },
  {
   "source": "SafetyGate",
+  "id": "SR/03748/26",
+  "date": "2026-12-14",
+  "title": "Lighting Equipment: Rose Diamond Table Lamp USB Charging Touch Lamp",
+  "hazard": "Burns, Fire. The battery management system lacks a cell temperature monitoring device. The battery can overheat and catch fire. This could spread to surrounding materials and cause severe burn injuries to the user.",
+  "description": "Cordless rechargeable LED table lamp with a transparent faceted plastic housing imitating crystal, equipped with a touch switch on top and supplied with a remote control and a white USB charging cable. The product does not comply with the General Product Safety Regulation nor with the European standards EN 60598-1 and EN 62133-2.",
+  "remedy": "Product Withdrawal From Market",
+  "manufacturer": "",
+  "country": "Hungary",
+  "units": null,
+  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120018",
+  "flags": [
+   "fire"
+  ],
+  "topics": [
+   "battery",
+   "charging"
+  ],
+  "score": 5
+ },
+ {
+  "source": "SafetyGate",
+  "id": "SR/03749/26",
+  "date": "2026-12-14",
+  "title": "Lighting Equipment: TELESCOPIC ZOOM FLASHLIGHT",
+  "hazard": "Burns, Fire. The battery management system lacks a temperature monitoring device. During charging, the battery can overheat and catch fire. This could spread to surrounding materials and cause severe burn injuries to the user.",
+  "description": "Black rechargeable LED flashlight with metal casing, featuring a side Chip on Board light panel, telescope zoom function, and a light-blue power button, supplied with a white USB charging cable. The product does not comply with the General Product Safety Regulation nor with the European standards EN 60598-1 and EN 62133-2.",
+  "remedy": "Product Withdrawal From Market",
+  "manufacturer": "",
+  "country": "Hungary",
+  "units": null,
+  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120007",
+  "flags": [
+   "fire"
+  ],
+  "topics": [
+   "battery",
+   "charging"
+  ],
+  "score": 5
+ },
+ {
+  "source": "SafetyGate",
   "id": "SR/03566/26",
   "date": "2026-12-09",
   "title": "Electrical Appliances: Hair clipper charger",
@@ -134,6 +176,24 @@
   "flags": [],
   "topics": [
    "energy-storage"
+  ],
+  "score": 1
+ },
+ {
+  "source": "NHTSA",
+  "id": "26V808000",
+  "date": "2026-12-10",
+  "title": "BMW of North America, LLC: Integrated Brake System's Electronic Control Unit May Short Circuit",
+  "hazard": "Loss of power-assisted braking can lengthen stopping distances, and loss of ABS or Dynamic Stability Control can affect handling and control, increasing the risk of a crash.",
+  "description": "ELECTRONIC STABILITY CONTROL (ESC) BMW of North America, LLC (BMW) is recalling certain 2027 IX3 50 XDrive electric vehicles. An extra spring inside the Integrated Brake System's Electronic Control Unit may cause a short circuit, disabling power-assisted braking, ABS, and Dynamic Stability Control.",
+  "remedy": "Dealers will replace the integrated braking system\u2019s control unit, free of charge. Owner notification letters are expected to be mailed February 1, 2027. Owners may contact BMW customer service at 1-800-525-7417. Vehicle Identification Numbers (VINs) involved in this recall will be searchable on NHTSA.gov beginning February 1, 2027.",
+  "manufacturer": "BMW of North America, LLC",
+  "country": "",
+  "units": 4,
+  "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V808000",
+  "flags": [],
+  "topics": [
+   "ev-traction"
   ],
   "score": 1
  },
