@@ -1,4 +1,4 @@
-# Recall radar: 2026-12-08 to 2026-12-15
+# Recall radar: 2026-12-09 to 2026-12-16
 
 14 relevant recalls · CPSC 5 · NHTSA 1 · SafetyGate 8
 
@@ -31,9 +31,9 @@ https://cpsc.gov/Recalls/2027/Quince-Recalls-Electric-Stainless-Steel-Salt-and-P
 | 5 | 2026-12-14 | SafetyGate | battery, charging | [Lighting Equipment: Rose Diamond Table Lamp USB Charging Touch Lamp](https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120018) |  |
 | 5 | 2026-12-14 | SafetyGate | battery, charging | [Lighting Equipment: TELESCOPIC ZOOM FLASHLIGHT](https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120007) |  |
 | 4 | 2026-12-09 | SafetyGate | charging | [Electrical Appliances: Hair clipper charger](https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119950) |  |
+| 1 | 2026-12-15 | SafetyGate | battery | [Motor Vehicles: Passenger car](https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119575) |  |
 | 1 | 2026-12-11 | SafetyGate | energy-storage | [Lifts: Nonlinear Energy Storage Buffer Nonlinear Energy S](https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120125) |  |
 | 1 | 2026-12-10 | NHTSA | ev-traction | [BMW of North America, LLC: Integrated Brake System's Electronic Control Unit…](https://www.nhtsa.gov/recalls?nhtsaId=26V808000) | 4 |
 | 1 | 2026-12-09 | SafetyGate | battery | [Toys: Bath Toys Light up](https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119992) |  |
 | 1 | 2026-12-09 | SafetyGate | battery | [Motor Vehicles: Grande Panda - BEV](https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119653) |  |
 | 1 | 2026-12-09 | SafetyGate | battery | [Motor Vehicles: Frontera](https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119652) |  |
-| 1 | 2026-12-08 | SafetyGate | battery | [Motor Vehicles: C3 Aircross V3, C3 V5](https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119651) |  |

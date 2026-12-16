@@ -163,6 +163,24 @@
  },
  {
   "source": "SafetyGate",
+  "id": "SR/03807/26",
+  "date": "2026-12-15",
+  "title": "Motor Vehicles: Passenger car",
+  "hazard": "Injuries. Air deflectors fitted to the front bumper grille may restrict the airflow reaching the engine and the 48 V battery cooling systems. Under certain driving conditions, such as overtaking, towing or driving at high ambient temperatures, this can lead to insufficient cooling that can reduce engine power.As a result, the 48V battery may disconnect as a protective measure, causing a powertrain malfunction and loss of hybrid functionality, increasing the risk of an accident.",
+  "description": "Passenger car. The product does not comply with the Regulation on the approval and market surveillance of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles.",
+  "remedy": "Product Recall From Consumers",
+  "manufacturer": "",
+  "country": "France",
+  "units": null,
+  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119575",
+  "flags": [],
+  "topics": [
+   "battery"
+  ],
+  "score": 1
+ },
+ {
+  "source": "SafetyGate",
   "id": "SR/03718/26",
   "date": "2026-12-11",
   "title": "Lifts: Nonlinear Energy Storage Buffer Nonlinear Energy S",
@@ -245,24 +263,6 @@
   "country": "France",
   "units": null,
   "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119652",
-  "flags": [],
-  "topics": [
-   "battery"
-  ],
-  "score": 1
- },
- {
-  "source": "SafetyGate",
-  "id": "SR/03643/26",
-  "date": "2026-12-08",
-  "title": "Motor Vehicles: C3 Aircross V3, C3 V5",
-  "hazard": "Injuries. A mounting component near the 12 V battery connection assembly may interfere with the assembly in the event of a collision, causing a loss of electrical power. As a result, certain functions, including the opening of the vehicle doors from the outside, may fail. This could hinder the rescue of occupants following an accident, increasing the risk of injury.",
-  "description": "Passenger car. The product does not comply with the Regulation on the approval and market surveillance of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles.",
-  "remedy": "Product Recall From Consumers",
-  "manufacturer": "",
-  "country": "France",
-  "units": null,
-  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119651",
   "flags": [],
   "topics": [
    "battery"
