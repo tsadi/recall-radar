@@ -1,6 +1,26 @@
 [
  {
   "source": "CPSC",
+  "id": "27145",
+  "date": "2026-12-17",
+  "title": "LiCB Expands Recall of Button Cell and Coin Batteries Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Federal Statute for Child-Resistant Packaging of Button Cell and Coin Batteries",
+  "hazard": "The lithium button cell and coin batteries are not in child-resistant packaging and do not bear the warning labels required under\u202fReese\u2019s Law.\u202fWhen button cell or coin batteries are swallowed, the ingested batteries can cause serious injuries, internal chemical burns, and death.",
+  "description": "This recall involves LiCB-branded lithium button cell and coin batteries. The 3V batteries are silver. The CR1225 batteries were sold in a single pack of five batteries and the CR1632 batteries were sold as two packs, each with five batteries. The brand name, \u201cLiCB\u201d and either \u201cCR1225\u201d or \u201cCR1632\u201d are embossed on the battery and printed on the product packaging.\n\n",
+  "remedy": "Consumers should stop using the batteries immediately, place them in an area that children cannot access and contact LiCB for a full refund. Consumers should dispose of the batteries according to local hazardous waste guidelines.   \n\n\nNote: Button cell and coin batteries are hazardous. Batteries should be disposed of or recycled by following local hazardous waste procedures.",
+  "manufacturer": "Guangzhou Lichengbei Battery Technology Co., Ltd., dba LiCB, of China",
+  "country": "China",
+  "units": 107701,
+  "url": "https://www.cpsc.gov/Recalls/2027/LiCB-Expands-Recall-of-Button-Cell-and-Coin-Batteries-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Federal-Statute-for-Child-Resistant-Packaging-of-Button-Cell-and-Coin-Batteries",
+  "flags": [
+   "fire"
+  ],
+  "topics": [
+   "battery"
+  ],
+  "score": 11
+ },
+ {
+  "source": "CPSC",
   "id": "27131",
   "date": "2026-12-10",
   "title": "Alliance Sports Group Recalls HALO Power Banks Due to Risk of Serious Injury or Death from Fire or Burn Hazards",
@@ -18,6 +38,27 @@
    "battery"
   ],
   "score": 11
+ },
+ {
+  "source": "CPSC",
+  "id": "27153",
+  "date": "2026-12-17",
+  "title": "CLAM Outdoors Recalls Rechargeable Hand Warmers Due to Risk of Serious Injury or Death from Fire and Burn Hazards",
+  "hazard": "The lithium-ion battery and electrical components in the recalled hand warmers can overheat and ignite, posing a risk of serious injury or death from fire and burn hazards.",
+  "description": "This recall involves CLAM-branded rechargeable hand warmers. The gray with blue hand warmers were sold in packs of two warmers that can be magnetically joined together and include a charging cable. The hand warmers have a USB-C port to charge the built-in lithium-ion batteries in each unit. The adjustable-heat hand warmers have LED indicator lights on the hard plastic shell and come with a silicone lanyard.  The white \u201cCLAM\u201d logo is printed on the top of the hand warmers and on the product packaging and model number \u201cOC-H01\u201d on the underside of the unit. ",
+  "remedy": "Consumers should stop using the recalled hand warmers immediately and contact CLAM Outdoors for a full refund or a $50 store credit. Consumers will be asked to go to https://clamoutdoors.com/pages/hand-warmer-recall  to obtain a claim number and instructions to destroy the hand warmers by writing in permanent marker \u201cRecalled\u201d on the product and send a photo, showing the marked hand warmer and the product\u2019s model to recall@clamoutdoors.com. Consumers should then dispose of the recalled product with the lithium-ion battery, in accordance with applicable local and state hazardous waste regulations. \n\nNote:\u202fDo not throw this recalled lithium-ion battery or device in the trash, the general recycling stream (e.g., street-level or curbside recycling bins), or used battery recycling boxes found at various retail and home improvement stores. Recalled lithium-ion batteries must be disposed of differently than other batteries, because they present a greater risk of fire. Your municipal household hazardous waste (HHW) collection center may accept this recalled lithium-ion battery or device for disposal. Before taking your battery or device to a HHW collection center, contact that office ahead of time and ask whether it accepts recalled lithium-ion batteries. If it does not, contact your municipality for further guidance.",
+  "manufacturer": "",
+  "country": "China",
+  "units": 3000,
+  "url": "https://www.cpsc.gov/Recalls/2027/CLAM-Outdoors-Recalls-Rechargeable-Hand-Warmers-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-and-Burn-Hazards",
+  "flags": [
+   "fire"
+  ],
+  "topics": [
+   "battery",
+   "charging"
+  ],
+  "score": 10
  },
  {
   "source": "CPSC",
@@ -41,6 +82,46 @@
  },
  {
   "source": "CPSC",
+  "id": "27138",
+  "date": "2026-12-17",
+  "title": "Arbor Scientific Recalls Digital Timers and Calipers Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Mandatory Standard for Consumer Products with Button Cell Batteries",
+  "hazard": "The recalled products violate the mandatory safety standard for consumer products with button cell and coin batteries because the button batteries can be accessed easily by children, posing an ingestion hazard. Additionally, the packaging and product do not have the warnings required under\u202fReese\u2019s Law. When button cell or coin batteries are swallowed, the ingested batteries can cause serious injuries, internal chemical burns and death.",
+  "description": "This recall involves Arbor Scientific Digital Stopwatch Timers, Model 52-3200 and Digital Calipers, Model 01-1030.  The Digital Stopwatch Timers come in white and have red buttons and yellow cords. The digital calipers are approximately 9.25 in length and come in black with a stainless-steel ruler. ",
+  "remedy": "Consumers should stop using the products immediately and contact Arbor Scientific for a replacement. Consumers will be asked to email helpdesk@arborsci.com with the subject line \u201cStopwatch Recall\u201d or \u201cCaliper Recall\u201d and include a photograph showing the product being disposed of in the trash. \n\nNote: Button cell batteries are hazardous. Batteries should be disposed of or recycled by following local hazardous waste procedures.",
+  "manufacturer": "",
+  "country": "China",
+  "units": 2289,
+  "url": "https://www.cpsc.gov/Recalls/2027/Arbor-Scientific-Recalls-Digital-Timers-and-Calipers-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Consumer-Products-with-Button-Cell-Batteries",
+  "flags": [
+   "fire"
+  ],
+  "topics": [
+   "battery"
+  ],
+  "score": 9
+ },
+ {
+  "source": "CPSC",
+  "id": "27149",
+  "date": "2026-12-17",
+  "title": "There For You Recalls Light-Up Party Banners Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Mandatory Standard for Consumer Products with Coin Batteries",
+  "hazard": "The banners violate the mandatory safety standard for consumer products with button cell and coin batteries because the lithium coin batteries for the LED light strips can be accessed easily by children, posing an ingestion hazard. Additionally, the packaging and product do not have the warnings required under Reese\u2019s Law. When button cell or coin batteries are swallowed, the ingested batteries can cause serious injuries, internal chemical burns and death.",
+  "description": "This recall involves OuMuaMua Luau Tiki Bar Banners with LED light strips. The banners have colorful tropical graphics, Tiki masks and the words \"TIKI BAR\" in large red letters. The LED light strips are attached along the top and bottom edges of the banners with two pre-installed CR2032 batteries. The banners do not have any brand identification or model numbers printed on them. The retail packaging bears an Amazon FNSKU barcode label \u201cX0047OA3E9\u201d.",
+  "remedy": "Consumers should stop using the recalled banners immediately and contact There For You for a full refund. Consumers should write \u201cRECALLED\u201d in permanent marker on the banner, throw the product away and email a photo of the disposed product to oumuamua.recall@guasslee.com. \n\n\nNote: Coin batteries are hazardous. Batteries should be disposed of or recycled by following local hazardous waste procedures.",
+  "manufacturer": "",
+  "country": "China",
+  "units": 4596,
+  "url": "https://www.cpsc.gov/Recalls/2027/There-For-You-Recalls-Light-Up-Party-Banners-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Consumer-Products-with-Coin-Batteries",
+  "flags": [
+   "fire"
+  ],
+  "topics": [
+   "battery"
+  ],
+  "score": 9
+ },
+ {
+  "source": "CPSC",
   "id": "27121",
   "date": "2026-12-10",
   "title": "Quince Recalls Electric Stainless-Steel Salt and Pepper Mills Due to Risk of Serious Injury from Burn and Fire Hazards",
@@ -58,6 +139,26 @@
    "battery"
   ],
   "score": 9
+ },
+ {
+  "source": "CPSC",
+  "id": "27142",
+  "date": "2026-12-17",
+  "title": "CompoCloset Recalls Dry Flush Toilets and Adapter Kits Due to Risk of Serious Injury or Death from Fire Hazard",
+  "hazard": "The lithium-ion batteries in the recalled S1 Dry Flush Sealing Toilets and S1 Adapter Kits do not prevent charging below zero degrees Celsius (32 degrees Fahrenheit), which can cause battery damage, an internal short circuit and a thermal event, posing a risk of serious injury or death from a fire hazard.",
+  "description": "This recall involves the S1 Dry Flush Sealing Toilets and S1 Adapter Kits that use a rechargeable lithium-ion battery pack. The toilets and adapter kits are intended for use in RVs, vans, cabins, boats and tiny spaces. The toilets are colored white or gray (sold as \u201cNoir\u201d). The adapter kit components are black in color and are used to convert CompoCloset Cuddy or Cuddy Lite composting toilets into sealing toilets. S1 toilets sold as the 12V version, which have no battery and run directly from 12V power, are not included in this recall.",
+  "remedy": "Consumers should stop using the recalled toilets and adapters immediately, unplug them from all power sources and contact CompoCloset for a full refund or repair. Consumers will need to register with CompoCloset at https://compocloset.com/pages/recall.  For a full refund in the form of the original payment, consumers must have purchased the products directly from CompoCloset.com. Owners who received the products as Kickstarter rewards are eligible for a free repair. \n\nFor the repair, CompoCloset will mail consumers both a free 12V bypass cable with a 12V auxiliary plug (cigarette-lighter-style plug), a new battery and instruction manuals. The bypass cable allows the toilet to run on 12V power without the battery. Consumers should dispose of the recalled batteries in accordance with local and state regulations.   \n\nNote:\u202fDo not throw the recalled lithium-ion battery or device in the trash, the general recycling stream (e.g., street-level or curbside recycling bins), or used battery recycling boxes found at various retail and home improvement stores. Recalled lithium-ion batteries must be disposed of differently than other batteries, because they present a greater risk of fire. Your municipal household hazardous waste (HHW) collection center may accept this recalled lithium-ion battery or device for disposal. Before taking your battery or device to a HHW collection center, contact that office ahead of time and ask whether it accepts recalled lithium-ion batteries. If it does not, contact your municipality for further guidance.",
+  "manufacturer": "CompoCloset Ltd., of the United Kingdom",
+  "country": "United States",
+  "units": 451,
+  "url": "https://www.cpsc.gov/Recalls/2027/CompoCloset-Recalls-Dry-Flush-Toilets-and-Adapter-Kits-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-Hazard",
+  "flags": [
+   "fire"
+  ],
+  "topics": [
+   "battery"
+  ],
+  "score": 8
  },
  {
   "source": "CPSC",
@@ -143,21 +244,21 @@
  },
  {
   "source": "SafetyGate",
-  "id": "SR/03566/26",
-  "date": "2026-12-09",
-  "title": "Electrical Appliances: Hair clipper charger",
-  "hazard": "Electric_Shock, Fire. The creepage and clearance distances of the electrical circuit of the device and its insulation are inadequate. Live parts may become accessible, and the user could receive an electric shock. Moreover, this may lead to a fire.",
-  "description": "Charger intended to be used with hair trimmers The product does not comply with the requirements of the Low Voltage Directive nor with the European standards EN 61558-1 and EN 61558-2.",
-  "remedy": "Removal From Online Marketplace",
+  "id": "SR/03817/26",
+  "date": "2026-12-17",
+  "title": "Toys: Chitarra Rock Musicale",
+  "hazard": "Chemical, Health_Risk_Other, Injuries. The screw securing a cover providing access to the battery compartment becomes separated from the cover simply unscrewing it. Due to insufficient securing of the battery compartment, batteries may become accessible to children. If a child puts them in the mouth, the batteries can overheat and release electrolyte which can be ingested by the child and cause damage to the gastrointestinal tract.\n\nMoreover, the toy emits flashing lights that may trigger epileptic seizures in susceptible individuals, and the required warning is not provided.",
+  "description": "Battery operated (AA batteries) toy guitar with lights and sounds. The product does not comply with the requirements of the Toy Safety Directive nor with European standards EN 71-1.",
+  "remedy": "Product Recall From Consumers; Product Withdrawal From Market",
   "manufacturer": "",
-  "country": "France",
+  "country": "Slovenia",
   "units": null,
-  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119950",
+  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119982",
   "flags": [
    "fire"
   ],
   "topics": [
-   "charging"
+   "battery"
   ],
   "score": 4
  },
@@ -212,60 +313,6 @@
   "flags": [],
   "topics": [
    "ev-traction"
-  ],
-  "score": 1
- },
- {
-  "source": "SafetyGate",
-  "id": "SR/03673/26",
-  "date": "2026-12-09",
-  "title": "Toys: Bath Toys Light up",
-  "hazard": "Choking. The toy has small parts (mermaid figure) that can easily detach. A small child could put them in the mouth and choke.",
-  "description": "Set of eight bath toy animals in different colours with non-replaceable batteries. The product does not comply with the requirements of the Toy Safety Directive nor with European standard EN 71-1.",
-  "remedy": "Removal From Online Marketplace",
-  "manufacturer": "",
-  "country": "Austria",
-  "units": null,
-  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119992",
-  "flags": [],
-  "topics": [
-   "battery"
-  ],
-  "score": 1
- },
- {
-  "source": "SafetyGate",
-  "id": "SR/03670/26",
-  "date": "2026-12-09",
-  "title": "Motor Vehicles: Grande Panda - BEV",
-  "hazard": "Injuries. A mounting component near the 12 V battery connection assembly may interfere with the assembly in the event of a collision, causing a loss of electrical power. As a result, certain functions, including the opening of the vehicle doors from the outside, may fail. This could hinder the rescue of occupants following an accident, increasing the risk of injury.",
-  "description": "Passenger car. The product does not comply with the Regulation on the approval and market surveillance of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles.",
-  "remedy": "Product Recall From Consumers",
-  "manufacturer": "",
-  "country": "France",
-  "units": null,
-  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119653",
-  "flags": [],
-  "topics": [
-   "battery"
-  ],
-  "score": 1
- },
- {
-  "source": "SafetyGate",
-  "id": "SR/03671/26",
-  "date": "2026-12-09",
-  "title": "Motor Vehicles: Frontera",
-  "hazard": "Injuries. A mounting component near the 12 V battery connection assembly may interfere with the assembly in the event of a collision, causing a loss of electrical power. As a result, certain functions, including the opening of the vehicle doors from the outside, may fail. This could hinder the rescue of occupants following an accident, increasing the risk of injury.",
-  "description": "Passenger car. The product does not comply with the Regulation on the approval and market surveillance of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles.",
-  "remedy": "Product Recall From Consumers",
-  "manufacturer": "",
-  "country": "France",
-  "units": null,
-  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119652",
-  "flags": [],
-  "topics": [
-   "battery"
   ],
   "score": 1
  }
