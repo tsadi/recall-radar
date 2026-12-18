@@ -8854,5 +8854,53 @@
   "flags": [],
   "topics": [],
   "score": 0
+ },
+ {
+  "source": "NHTSA",
+  "id": "26V815000",
+  "date": "2026-12-14",
+  "title": "Ford Motor Company: Center High-Mounted Brake Light May Fail",
+  "hazard": "An inoperative center high-mounted brake light may fail to alert other drivers that the vehicle is braking, increasing the risk of a crash.",
+  "description": "EXTERIOR LIGHTING Ford Motor Company (Ford) is recalling certain 2025 F-250 SD and F-350 SD vehicles. An electrical circuit failure within the LED center high-mounted brake light may cause the brake light to fail. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 108, \"Lamps, Reflective Devices, and Associated Equipment.\"",
+  "remedy": "Dealers will inspect and replace the center high-mounted brake light, as necessary, free of charge. Owner notification letters are expected to be mailed January 22, 2027. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 26C55. Vehicle Identification Numbers (VINs) involved in this recall will become searchable on NHTSA.gov beginning December 17, 2026.",
+  "manufacturer": "Ford Motor Company",
+  "country": "",
+  "units": 1772,
+  "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V815000",
+  "flags": [],
+  "topics": [],
+  "score": 0
+ },
+ {
+  "source": "NHTSA",
+  "id": "26V814000",
+  "date": "2026-12-14",
+  "title": "Ford Motor Company: Front Passenger Air Bag May Deploy Improperly",
+  "hazard": "In a crash, an improperly deployed air bag can fail to protect the passenger or break the instrument panel, sending fragments into the vehicle. Either situation can increase the risk of injury.",
+  "description": "AIR BAGS Ford Motor Company (Ford) is recalling certain 2018-2023 Mustang vehicles. The instrument panel air bag door may fail to tear properly during a front passenger air bag deployment.",
+  "remedy": "The remedy is currently under development. Interim letters, notifying owners of the safety risk, are expected to be mailed January 4, 2027. Additional letters will be sent once the final remedy is available, anticipated for May 1, 2027. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 26S90. Vehicle Identification Numbers (VINs) involved in this recall became searchable on NHTSA.gov beginning December 16, 2026.",
+  "manufacturer": "Ford Motor Company",
+  "country": "",
+  "units": 343122,
+  "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V814000",
+  "flags": [],
+  "topics": [],
+  "score": 0
+ },
+ {
+  "source": "NHTSA",
+  "id": "26V813000",
+  "date": "2026-12-14",
+  "title": "Ford Motor Company: Vehicle May Roll Away/FMVSS 102, 114",
+  "hazard": "Without a visual or audible warning that the vehicle is not in Park, the driver may exit the vehicle without applying the parking brake, allowing the vehicle to roll away and increasing the risk of a crash.",
+  "description": "ELECTRICAL SYSTEM Ford Motor Company (Ford) is recalling certain 2018 Mustang vehicles that were previously repaired incorrectly under recall number 17V814. In the event the ignition is turned off and the transmission is not in park, the instrument cluster may not illuminate the PRNDL gear position display and the operator may not receive the \"Key in Ignition\" chime when the driver's door is opened. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) numbers 102, \"Transmission Shift Lever Sequence, Starter Interlock, and Transmission Braking Effect,\" and 114, \"Theft Protection and Rollaway Prevention.\"",
+  "remedy": "Dealers will inspect and update the powertrain control module (PCM) software, as necessary, free of charge. Owner notification letters are expected to be mailed December 18, 2026. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 26C56. Vehicle Identification Numbers (VINs) involved in this recall became searchable on NHTSA.gov on December 11, 2026.",
+  "manufacturer": "Ford Motor Company",
+  "country": "",
+  "units": 1262,
+  "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V813000",
+  "flags": [],
+  "topics": [],
+  "score": 0
  }
 ]
