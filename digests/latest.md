@@ -1,6 +1,6 @@
-# Recall radar: 2026-12-11 to 2026-12-18
+# Recall radar: 2026-12-12 to 2026-12-19
 
-10 relevant recalls · CPSC 5 · SafetyGate 5
+10 relevant recalls · CPSC 5 · NHTSA 1 · SafetyGate 4
 
 ## Worth a post
 
@@ -31,5 +31,5 @@ https://www.cpsc.gov/Recalls/2027/Arbor-Scientific-Recalls-Digital-Timers-and-Ca
 | 5 | 2026-12-14 | SafetyGate | battery, charging | [Lighting Equipment: Rose Diamond Table Lamp USB Charging Touch Lamp](https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120018) |  |
 | 5 | 2026-12-14 | SafetyGate | battery, charging | [Lighting Equipment: TELESCOPIC ZOOM FLASHLIGHT](https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120007) |  |
 | 4 | 2026-12-17 | SafetyGate | battery | [Toys: Chitarra Rock Musicale](https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119982) |  |
+| 1 | 2026-12-16 | NHTSA | energy-storage | [Hexagon Purus Systems USA LLC: Inverter Fastener May Loosen and Cause a Loss…](https://www.nhtsa.gov/recalls?nhtsaId=26V824000) | 13 |
 | 1 | 2026-12-15 | SafetyGate | battery | [Motor Vehicles: Passenger car](https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119575) |  |
-| 1 | 2026-12-11 | SafetyGate | energy-storage | [Lifts: Nonlinear Energy Storage Buffer Nonlinear Energy S](https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120125) |  |

@@ -163,6 +163,24 @@
   "score": 4
  },
  {
+  "source": "NHTSA",
+  "id": "26V824000",
+  "date": "2026-12-16",
+  "title": "Hexagon Purus Systems USA LLC: Inverter Fastener May Loosen and Cause a Loss of Drive Power",
+  "hazard": "A loss of drive power increases the risk of a crash.",
+  "description": "ELECTRICAL SYSTEM Hexagon Purus Systems USA LLC (Hexagon Purus) is recalling certain 2025-2026 Hino Le vehicles. An internal inverter fastener may loosen or detach, causing a loss of drive power.",
+  "remedy": "Owners are advised not to drive their vehicle until the remedy is completed. Hexagon Purus will replace the inverter, free of charge. Owner notification letters are expected to be mailed by December 30, 2026. Owners may contact Hexagon Purus' customer service at 1-949-359-8168.",
+  "manufacturer": "Hexagon Purus Systems USA LLC",
+  "country": "",
+  "units": 13,
+  "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V824000",
+  "flags": [],
+  "topics": [
+   "energy-storage"
+  ],
+  "score": 1
+ },
+ {
   "source": "SafetyGate",
   "id": "SR/03807/26",
   "date": "2026-12-15",
@@ -177,24 +195,6 @@
   "flags": [],
   "topics": [
    "battery"
-  ],
-  "score": 1
- },
- {
-  "source": "SafetyGate",
-  "id": "SR/03718/26",
-  "date": "2026-12-11",
-  "title": "Lifts: Nonlinear Energy Storage Buffer Nonlinear Energy S",
-  "hazard": "Injuries. The buffers do not prevent a too quick deceleration of the lift, causing injuries to the people inside.",
-  "description": "Nonlinear energy storage lift buffer The product does not comply with the requirements of the Lifts Directive.",
-  "remedy": "Ban Marketing Of Product; Import Rejected At Border",
-  "manufacturer": "",
-  "country": "Malta",
-  "units": null,
-  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120125",
-  "flags": [],
-  "topics": [
-   "energy-storage"
   ],
   "score": 1
  }
