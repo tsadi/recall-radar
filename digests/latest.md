@@ -1,4 +1,4 @@
-# Recall radar: 2026-12-12 to 2026-12-19
+# Recall radar: 2026-12-13 to 2026-12-20
 
 10 relevant recalls · CPSC 5 · NHTSA 1 · SafetyGate 4
 
