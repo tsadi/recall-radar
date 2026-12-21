@@ -144,6 +144,26 @@
  },
  {
   "source": "SafetyGate",
+  "id": "OR/00138/26",
+  "date": "2026-12-21",
+  "title": "Toys: Canto HL-3738SS Electronic Keyboard",
+  "hazard": "Burns, Chemical, Injuries. The toy's battery compartment opens easily without tools, making the batteries inside easily accessible to children. The construction of the battery compartment allows one or more batteries to be inserted with reversed polarity. Furthermore, when the toy is powered externally via a USB cable, the primary batteries are not automatically disconnected from the circuit. These deficiencies may result in unintended charging of primary batteries, leading to overheating and leakage of electrolyte. Children may come into contact with the leaked electrolyte or ingest it, resulting in chemical burns to the skin, oral mucosa or gastrointestinal tract. \nAdditionally, accessible surfaces of the toy may overheat under fault conditions, causing thermal burns\n",
+  "description": "Black USB and battery operated (AA batteries) toy synthesiser with an attached microphone. The product does not comply with the requirements of the Toy Safety Directive nor with the European standard EN 62115.",
+  "remedy": "Product Withdrawal From Market; Product Recall From Consumers",
+  "manufacturer": "",
+  "country": "Slovenia",
+  "units": null,
+  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120098",
+  "flags": [
+   "fire"
+  ],
+  "topics": [
+   "battery"
+  ],
+  "score": 4
+ },
+ {
+  "source": "SafetyGate",
   "id": "SR/03817/26",
   "date": "2026-12-17",
   "title": "Toys: Chitarra Rock Musicale",

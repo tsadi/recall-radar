@@ -1,6 +1,6 @@
-# Recall radar: 2026-12-13 to 2026-12-20
+# Recall radar: 2026-12-14 to 2026-12-21
 
-10 relevant recalls · CPSC 5 · NHTSA 1 · SafetyGate 4
+11 relevant recalls · CPSC 5 · NHTSA 1 · SafetyGate 5
 
 ## Worth a post
 
@@ -30,6 +30,7 @@ https://www.cpsc.gov/Recalls/2027/Arbor-Scientific-Recalls-Digital-Timers-and-Ca
 | 8 | 2026-12-17 | CPSC | battery | [CompoCloset Recalls Dry Flush Toilets and Adapter Kits Due to Risk of Serious…](https://www.cpsc.gov/Recalls/2027/CompoCloset-Recalls-Dry-Flush-Toilets-and-Adapter-Kits-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-Hazard) | 451 |
 | 5 | 2026-12-14 | SafetyGate | battery, charging | [Lighting Equipment: Rose Diamond Table Lamp USB Charging Touch Lamp](https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120018) |  |
 | 5 | 2026-12-14 | SafetyGate | battery, charging | [Lighting Equipment: TELESCOPIC ZOOM FLASHLIGHT](https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120007) |  |
+| 4 | 2026-12-21 | SafetyGate | battery | [Toys: Canto HL-3738SS Electronic Keyboard](https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120098) |  |
 | 4 | 2026-12-17 | SafetyGate | battery | [Toys: Chitarra Rock Musicale](https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119982) |  |
 | 1 | 2026-12-16 | NHTSA | energy-storage | [Hexagon Purus Systems USA LLC: Inverter Fastener May Loosen and Cause a Loss…](https://www.nhtsa.gov/recalls?nhtsaId=26V824000) | 13 |
 | 1 | 2026-12-15 | SafetyGate | battery | [Motor Vehicles: Passenger car](https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119575) |  |
