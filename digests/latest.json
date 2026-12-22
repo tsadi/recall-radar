@@ -102,48 +102,6 @@
  },
  {
   "source": "SafetyGate",
-  "id": "SR/03748/26",
-  "date": "2026-12-14",
-  "title": "Lighting Equipment: Rose Diamond Table Lamp USB Charging Touch Lamp",
-  "hazard": "Burns, Fire. The battery management system lacks a cell temperature monitoring device. The battery can overheat and catch fire. This could spread to surrounding materials and cause severe burn injuries to the user.",
-  "description": "Cordless rechargeable LED table lamp with a transparent faceted plastic housing imitating crystal, equipped with a touch switch on top and supplied with a remote control and a white USB charging cable. The product does not comply with the General Product Safety Regulation nor with the European standards EN 60598-1 and EN 62133-2.",
-  "remedy": "Product Withdrawal From Market",
-  "manufacturer": "",
-  "country": "Hungary",
-  "units": null,
-  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120018",
-  "flags": [
-   "fire"
-  ],
-  "topics": [
-   "battery",
-   "charging"
-  ],
-  "score": 5
- },
- {
-  "source": "SafetyGate",
-  "id": "SR/03749/26",
-  "date": "2026-12-14",
-  "title": "Lighting Equipment: TELESCOPIC ZOOM FLASHLIGHT",
-  "hazard": "Burns, Fire. The battery management system lacks a temperature monitoring device. During charging, the battery can overheat and catch fire. This could spread to surrounding materials and cause severe burn injuries to the user.",
-  "description": "Black rechargeable LED flashlight with metal casing, featuring a side Chip on Board light panel, telescope zoom function, and a light-blue power button, supplied with a white USB charging cable. The product does not comply with the General Product Safety Regulation nor with the European standards EN 60598-1 and EN 62133-2.",
-  "remedy": "Product Withdrawal From Market",
-  "manufacturer": "",
-  "country": "Hungary",
-  "units": null,
-  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120007",
-  "flags": [
-   "fire"
-  ],
-  "topics": [
-   "battery",
-   "charging"
-  ],
-  "score": 5
- },
- {
-  "source": "SafetyGate",
   "id": "OR/00138/26",
   "date": "2026-12-21",
   "title": "Toys: Canto HL-3738SS Electronic Keyboard",
