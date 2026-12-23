@@ -101,6 +101,67 @@
   "score": 8
  },
  {
+  "source": "NHTSA",
+  "id": "26V828000",
+  "date": "2026-12-17",
+  "title": "Volvo Trucks North America: Moisture in Battery May Cause Fire",
+  "hazard": "Moisture inside a high voltage battery increases the risk of a fire.",
+  "description": "ELECTRICAL SYSTEM Volvo Trucks North America (Volvo Trucks) is recalling certain 2024-2025 VNRE vehicles previously repaired under NHTSA recall 23V280. The high voltage battery pack may contain residual moisture.",
+  "remedy": "Dealers will replace the high voltage battery, free of charge. Owner notification letters are expected to be mailed February 12, 2027. Owners may contact Volvo Trucks customer service at 1-800-528-6586. Volvo Truck's number for this recall is RVXX2618. Vehicle Identification Numbers (VINs) involved in this recall will become searchable on NHTSA.gov beginning February 12, 2027.",
+  "manufacturer": "Volvo Trucks North America",
+  "country": "",
+  "units": 2,
+  "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V828000",
+  "flags": [
+   "fire"
+  ],
+  "topics": [
+   "battery",
+   "ev-traction"
+  ],
+  "score": 5
+ },
+ {
+  "source": "NHTSA",
+  "id": "26V824000",
+  "date": "2026-12-16",
+  "title": "Hexagon Purus Systems USA LLC: Inverter Fastener May Loosen and Cause a Loss of Drive Power",
+  "hazard": "A loss of drive power increases the risk of a crash.",
+  "description": "ELECTRICAL SYSTEM Hexagon Purus Systems USA LLC (Hexagon Purus) is recalling certain 2025-2026 Hino Le vehicles. An internal inverter fastener may loosen or detach, causing a loss of drive power.",
+  "remedy": "Owners are advised not to drive their vehicle until the remedy is completed. Hexagon Purus will replace the inverter, free of charge. Owner notification letters are expected to be mailed by December 30, 2026. Owners may contact Hexagon Purus' customer service at 1-949-359-8168.",
+  "manufacturer": "Hexagon Purus Systems USA LLC",
+  "country": "",
+  "units": 13,
+  "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V824000",
+  "flags": [
+   "do_not_drive"
+  ],
+  "topics": [
+   "energy-storage"
+  ],
+  "score": 5
+ },
+ {
+  "source": "SafetyGate",
+  "id": "OR/00141/26",
+  "date": "2026-12-23",
+  "title": "Toys: Electric train",
+  "hazard": "Chemical, Health_Risk_Other. The toy's battery compartment opens easily without tools, making the batteries inside easily accessible to children. The construction of the battery compartment allows one or more batteries to be inserted with reversed polarity. These deficiencies may result in unintended charging of primary batteries, leading to overheating and leakage of electrolyte. Children may come into contact with the leaked electrolyte or ingest it, resulting in chemical burns to the skin, oral mucosa or gastrointestinal tract.",
+  "description": "Battery-operated electric toy train (2 x 1.5 V batteries not included), in red and black, consisting of a locomotive and three carriages. The product does not comply with the requirements of the Toy Safety Directive nor with the European standard EN 62115.",
+  "remedy": "Product Withdrawal From Market; Product Recall From Consumers",
+  "manufacturer": "",
+  "country": "Slovenia",
+  "units": null,
+  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120270",
+  "flags": [
+   "fire"
+  ],
+  "topics": [
+   "battery"
+  ],
+  "score": 4
+ },
+ {
   "source": "SafetyGate",
   "id": "OR/00138/26",
   "date": "2026-12-21",
@@ -142,37 +203,37 @@
  },
  {
   "source": "NHTSA",
-  "id": "26V824000",
-  "date": "2026-12-16",
-  "title": "Hexagon Purus Systems USA LLC: Inverter Fastener May Loosen and Cause a Loss of Drive Power",
-  "hazard": "A loss of drive power increases the risk of a crash.",
-  "description": "ELECTRICAL SYSTEM Hexagon Purus Systems USA LLC (Hexagon Purus) is recalling certain 2025-2026 Hino Le vehicles. An internal inverter fastener may loosen or detach, causing a loss of drive power.",
-  "remedy": "Owners are advised not to drive their vehicle until the remedy is completed. Hexagon Purus will replace the inverter, free of charge. Owner notification letters are expected to be mailed by December 30, 2026. Owners may contact Hexagon Purus' customer service at 1-949-359-8168.",
-  "manufacturer": "Hexagon Purus Systems USA LLC",
+  "id": "26V831000",
+  "date": "2026-12-17",
+  "title": "International Motors, LLC: TPIM Software Error May Cause a Loss of Drive Power",
+  "hazard": "A loss of drive power may increase the risk of a crash. Additionally, a disabled school bus may require an evacuation procedure in an uncontrolled traffic situation, increasing the risk of injury to passengers.",
+  "description": "ELECTRICAL SYSTEM International Motors, LLC (International) is recalling certain 2022-2026 IC Bus EVSB school buses. The traction power inverter module (TPIM) may fail to respond to an 'Off' command, damaging the motor winding and causing a loss of drive power.",
+  "remedy": "Dealers will update the TPIM software, free of charge. Owner notification letters are expected to be mailed February 15, 2027. Owners may contact International customer service at 1-331-332-5000. International's number for this recall is 26518.",
+  "manufacturer": "International Motors, LLC",
   "country": "",
-  "units": 13,
-  "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V824000",
+  "units": 2510,
+  "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V831000",
   "flags": [],
   "topics": [
    "energy-storage"
   ],
-  "score": 1
+  "score": 2
  },
  {
   "source": "SafetyGate",
-  "id": "SR/03807/26",
-  "date": "2026-12-15",
-  "title": "Motor Vehicles: Passenger car",
-  "hazard": "Injuries. Air deflectors fitted to the front bumper grille may restrict the airflow reaching the engine and the 48 V battery cooling systems. Under certain driving conditions, such as overtaking, towing or driving at high ambient temperatures, this can lead to insufficient cooling that can reduce engine power.As a result, the 48V battery may disconnect as a protective measure, causing a powertrain malfunction and loss of hybrid functionality, increasing the risk of an accident.",
-  "description": "Passenger car. The product does not comply with the Regulation on the approval and market surveillance of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles.",
-  "remedy": "Product Recall From Consumers",
+  "id": "SR/03278/26",
+  "date": "2026-12-23",
+  "title": "Hobby Sports Equipment: Electric bicycle",
+  "hazard": "Injuries. Only bikes modified by BR Ebikes are affected. These bikes have been fitted with concealed override switches beneath the seat, allowing riders to bypass the legally mandated speed limit of 25 km/h and reach speeds of approximately 30 km/h. This could reduce the rider\u2019s ability to control the vehicle, increasing the risk of an accident and injury.",
+  "description": "Electric bicycle, 250W pedal assist. The product does not comply with the requirements of the Machinery Directive.",
+  "remedy": "Product Withdrawal From Market; Product Recall From Consumers",
   "manufacturer": "",
-  "country": "France",
+  "country": "United Kingdom in respect of Northern Ireland",
   "units": null,
-  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119575",
+  "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119560",
   "flags": [],
   "topics": [
-   "battery"
+   "e-mobility"
   ],
   "score": 1
  }

@@ -1,6 +1,6 @@
-# Recall radar: 2026-12-15 to 2026-12-22
+# Recall radar: 2026-12-16 to 2026-12-23
 
-9 relevant recalls · CPSC 5 · NHTSA 1 · SafetyGate 3
+12 relevant recalls · CPSC 5 · NHTSA 3 · SafetyGate 4
 
 ## Worth a post
 
@@ -28,7 +28,10 @@ https://www.cpsc.gov/Recalls/2027/Arbor-Scientific-Recalls-Digital-Timers-and-Ca
 | 9 | 2026-12-17 | CPSC | battery | [Arbor Scientific Recalls Digital Timers and Calipers Due to Risk of Serious…](https://www.cpsc.gov/Recalls/2027/Arbor-Scientific-Recalls-Digital-Timers-and-Calipers-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Consumer-Products-with-Button-Cell-Batteries) | 2,289 |
 | 9 | 2026-12-17 | CPSC | battery | [There For You Recalls Light-Up Party Banners Due to Risk of Serious Injury or…](https://www.cpsc.gov/Recalls/2027/There-For-You-Recalls-Light-Up-Party-Banners-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Consumer-Products-with-Coin-Batteries) | 4,596 |
 | 8 | 2026-12-17 | CPSC | battery | [CompoCloset Recalls Dry Flush Toilets and Adapter Kits Due to Risk of Serious…](https://www.cpsc.gov/Recalls/2027/CompoCloset-Recalls-Dry-Flush-Toilets-and-Adapter-Kits-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-Hazard) | 451 |
+| 5 | 2026-12-17 | NHTSA | battery, ev-traction | [Volvo Trucks North America: Moisture in Battery May Cause Fire](https://www.nhtsa.gov/recalls?nhtsaId=26V828000) | 2 |
+| 5 | 2026-12-16 | NHTSA | energy-storage | [Hexagon Purus Systems USA LLC: Inverter Fastener May Loosen and Cause a Loss…](https://www.nhtsa.gov/recalls?nhtsaId=26V824000) | 13 |
+| 4 | 2026-12-23 | SafetyGate | battery | [Toys: Electric train](https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120270) |  |
 | 4 | 2026-12-21 | SafetyGate | battery | [Toys: Canto HL-3738SS Electronic Keyboard](https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120098) |  |
 | 4 | 2026-12-17 | SafetyGate | battery | [Toys: Chitarra Rock Musicale](https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119982) |  |
-| 1 | 2026-12-16 | NHTSA | energy-storage | [Hexagon Purus Systems USA LLC: Inverter Fastener May Loosen and Cause a Loss…](https://www.nhtsa.gov/recalls?nhtsaId=26V824000) | 13 |
-| 1 | 2026-12-15 | SafetyGate | battery | [Motor Vehicles: Passenger car](https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119575) |  |
+| 2 | 2026-12-17 | NHTSA | energy-storage | [International Motors, LLC: TPIM Software Error May Cause a Loss of Drive Power](https://www.nhtsa.gov/recalls?nhtsaId=26V831000) | 2,510 |
+| 1 | 2026-12-23 | SafetyGate | e-mobility | [Hobby Sports Equipment: Electric bicycle](https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119560) |  |
