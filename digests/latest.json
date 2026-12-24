@@ -122,33 +122,13 @@
   "score": 5
  },
  {
-  "source": "NHTSA",
-  "id": "26V824000",
-  "date": "2026-12-16",
-  "title": "Hexagon Purus Systems USA LLC: Inverter Fastener May Loosen and Cause a Loss of Drive Power",
-  "hazard": "A loss of drive power increases the risk of a crash.",
-  "description": "ELECTRICAL SYSTEM Hexagon Purus Systems USA LLC (Hexagon Purus) is recalling certain 2025-2026 Hino Le vehicles. An internal inverter fastener may loosen or detach, causing a loss of drive power.",
-  "remedy": "Owners are advised not to drive their vehicle until the remedy is completed. Hexagon Purus will replace the inverter, free of charge. Owner notification letters are expected to be mailed by December 30, 2026. Owners may contact Hexagon Purus' customer service at 1-949-359-8168.",
-  "manufacturer": "Hexagon Purus Systems USA LLC",
-  "country": "",
-  "units": 13,
-  "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V824000",
-  "flags": [
-   "do_not_drive"
-  ],
-  "topics": [
-   "energy-storage"
-  ],
-  "score": 5
- },
- {
   "source": "SafetyGate",
   "id": "OR/00141/26",
   "date": "2026-12-23",
   "title": "Toys: Electric train",
   "hazard": "Chemical, Health_Risk_Other. The toy's battery compartment opens easily without tools, making the batteries inside easily accessible to children. The construction of the battery compartment allows one or more batteries to be inserted with reversed polarity. These deficiencies may result in unintended charging of primary batteries, leading to overheating and leakage of electrolyte. Children may come into contact with the leaked electrolyte or ingest it, resulting in chemical burns to the skin, oral mucosa or gastrointestinal tract.",
   "description": "Battery-operated electric toy train (2 x 1.5 V batteries not included), in red and black, consisting of a locomotive and three carriages. The product does not comply with the requirements of the Toy Safety Directive nor with the European standard EN 62115.",
-  "remedy": "Product Withdrawal From Market; Product Recall From Consumers",
+  "remedy": "Product Recall From Consumers; Product Withdrawal From Market",
   "manufacturer": "",
   "country": "Slovenia",
   "units": null,
